@@ -1,0 +1,15 @@
+OK: loaded F:\cnetlab-phase2-22i1979-22i1959-22i1914\server\data/data.csv rows=47 cols=['area', 'rooms', 'price']
+MEAN:price:283617.87195652176
+MEDIAN:price:262622.22
+STD:price:170091.04046080643
+VAR:price:28930962045.039692
+MIN:price:33147.61
+MAX:price:592525.55
+CORR:area:price:0.1858829596031391
+COV:rooms:price:54708.34990909088
+VALUE_COUNTS:rooms:{4.0: 13, 2.0: 11, 6.0: 8, 1.0: 5, 5.0: 5, 3.0: 4}
+ML_TRAINED:linreg_price_area_rooms:{'mse': 39359529068.105804, 'mae': 166541.80394836332, 'r2': -2.075852854261769, 'train_time': 0.0019943714141845703}
+ML_PRED:linreg_price_area_rooms:296107.06997528335
+ML_SCORE:linreg_price_area_rooms:r2:-2.075852854261769
+ML_KMEANS:counts={0: 17, 1: 14, 2: 14}:inertia=113024644375.87833
+OK: server exiting
